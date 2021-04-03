@@ -2,8 +2,8 @@
 
 Welcome to the StockML wiki!
 
-[Setup](setup.md)
+[Setup](https://github.com/Jonathan-Chandra/StockML/wiki/Setup)
 
-[References](References.md)
+[References](https://github.com/Jonathan-Chandra/StockML/wiki/References)
 
-[Contributors](Contributors.md)
+[Contributors](https://github.com/Jonathan-Chandra/StockML/wiki/Contributors)
