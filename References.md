@@ -10,6 +10,8 @@
 
 [pyMongo Documentation](https://pymongo.readthedocs.io/en/stable/index.html)
 
+[.log files in Python](https://docs.python.org/3/howto/logging.html)
+
 ## Machine Learning & Stocks
 
 [Machine Learning for Stock Trading](https://www.education-ecosystem.com/andreybu/l9kEd-machine-learning-for-stock-trading/9b4Dv-intro-video-machine-learning-for-stock-trading/)
